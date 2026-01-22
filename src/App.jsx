@@ -2,9 +2,8 @@ import './App.css'
 
 function App() {
   const handleDownload = () => {
-    // Add your download logic here
-    console.log('Download started...')
-    // Example: window.location.href = 'your-download-link'
+    // Direct download link
+    window.location.href = 'https://www.dropbox.com/scl/fi/0ugk6nas00d48rqvd4ky3/imodule-Setup-1.0.23.exe?rlkey=vpwwxfvzw5h8ibsknyonaj9wb&st=l83off71&dl=1'
   }
 
   return (
